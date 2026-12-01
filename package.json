@@ -1,0 +1,20 @@
+{
+  "name": "my-final-repo",
+  "version": "1.0.0",
+  "description": "HTTP server",
+  "keywords": [
+    "залишити",
+    "порожнім"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "залишити порожнім"
+  },
+  "license": "ISC",
+  "author": "Вікторія",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "залишити порожнім"
+  }
+}
